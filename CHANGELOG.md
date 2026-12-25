@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.4.0](https://github.com/JoshuaKGoldberg/github-sponsors-to-markdown/compare/0.3.1...0.4.0) (2026-12-25)
+
+### Features
+
+- raise the minimum Node.js version to 22.22.2 ([#1197](https://github.com/JoshuaKGoldberg/github-sponsors-to-markdown/issues/1197)) ([7cb842b](https://github.com/JoshuaKGoldberg/github-sponsors-to-markdown/commit/7cb842bc65cdcd1ca762795b14e035b0dfd3781d)), closes [#1196](https://github.com/JoshuaKGoldberg/github-sponsors-to-markdown/issues/1196), references [#1157](https://github.com/JoshuaKGoldberg/github-sponsors-to-markdown/issues/1157)
+
 ## [0.3.1](https://github.com/JoshuaKGoldberg/github-sponsors-to-markdown/compare/0.3.0...0.3.1) (2026-11-24)
 
 ### Bug Fixes
